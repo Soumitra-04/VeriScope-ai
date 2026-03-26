@@ -1,0 +1,8 @@
+groq
+python-dotenv
+tavily-python
+beautifulsoup4
+requests
+newspaper3k
+pydantic
+rich

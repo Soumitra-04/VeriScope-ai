@@ -1,0 +1,18 @@
+[project]
+name = "veriscope-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "duckduckgo-search>=8.1.1",
+    "groq>=1.1.2",
+    "newspaper3k>=0.2.8",
+    "openai>=2.30.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
+    "rich>=14.3.3",
+    "tavily>=1.1.0",
+]
